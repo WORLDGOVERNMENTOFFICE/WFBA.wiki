@@ -2,7 +2,7 @@ Welcome to the WFBA wiki<br>
 <br>****World Famous Brand Association.
 <br>世界名牌协会****
 <br>[www.wfba.org](https://www.wfba.org)
-<br>****world Exposition Limited
+<br>****World Exposition Limited
 <br>万邦会展有限公司****
 <br>[www.wfba.org.cn](https://www.wfba.org.cn)
 <br>
